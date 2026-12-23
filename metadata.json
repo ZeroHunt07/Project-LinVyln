@@ -1,0 +1,6 @@
+{
+  "name": "SpinPix",
+  "description": "Retro pixelated rotating Spotify vinyl disk widget with synced scrolling lyrics, media key support, and Linux native desktop launcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
